@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sreeja's Art Gallery</title>
+  <meta
+    name="description"
+    content="Sreeja's Art Gallery — a curated collection of traditional Indian art, landscapes, portraits, watercolors, and intricate Zentangle illustrations."
+  />
+
+  <!-- Editorial serif + clean sans-serif fonts (falls back gracefully offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <!-- ========== 1. SITE HEADER & NAVIGATION ========== -->
+  <header class="site-header">
+    <a href="#top" class="brand">Sreeja's Art Gallery</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#gallery">Gallery</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== 2. INTRO / HERO SECTION ========== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">Original Artworks &bull; Handmade Collection</p>
+      <h1 id="hero-title">Sreeja's <em>Art Gallery</em></h1>
+      <p class="hero-copy">
+        Welcome to my little corner of color, ink, and imagination. Here you'll find
+        a collection of my favorite pieces—from traditional Kalamkari and Madhubani
+        art to dreamy landscapes, expressive portraits, and intricate Zentangles.
+        Hover over any artwork for a closer look, or click to read more.
+      </p>
+    </section>
+
+    <!-- ========== 3. GALLERY & CATEGORY FILTERS ========== -->
+    <section id="gallery" class="gallery-section" aria-label="Artwork gallery">
+      <div class="gallery-toolbar">
+        <div class="filters" role="group" aria-label="Filter artworks by style">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            All
+          </button>
+          <button type="button" class="filter-btn" data-filter="traditional" aria-pressed="false">
+            Traditional &amp; Devotional
+          </button>
+          <button type="button" class="filter-btn" data-filter="scenery" aria-pressed="false">
+            Nature &amp; Scenery
+          </button>
+          <button type="button" class="filter-btn" data-filter="portraits" aria-pressed="false">
+            Portraits &amp; Character
+          </button>
+          <button type="button" class="filter-btn" data-filter="zentangle" aria-pressed="false">
+            Zentangle &amp; Mandala
+          </button>
+        </div>
+        <p class="artwork-count" id="artwork-count" aria-live="polite">14 works</p>
+      </div>
+
+      <!-- JavaScript inserts each artwork card inside this grid -->
+      <div class="gallery-grid" id="gallery-grid"></div>
+
+      <noscript>
+        <p class="noscript-note">
+          Please enable JavaScript to browse and filter the artwork gallery.
+        </p>
+      </noscript>
+    </section>
+
+    <!-- ========== 4. ABOUT SECTION ========== -->
+    <section id="about" class="about-section" aria-labelledby="about-title">
+      <div class="about-inner">
+        <p class="eyebrow">Behind the Brush</p>
+        <h2 id="about-title">Stories told in line, wash, and patience.</h2>
+        <p>
+          Every artwork in this gallery began as a quiet moment of curiosity—experimenting
+          with classic masters like Monet and Van Gogh, celebrating Indian folk traditions,
+          or losing track of time inside tiny pen-and-ink patterns. Every piece is displayed
+          uncropped so you can see the full composition just as it sits on paper and canvas.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 5. FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">Sreeja's Art Gallery</p>
+      <p class="footer-note">Made with sage, blush, warm beige, and a love for handmade art.</p>
+      <div class="footer-meta">
+        <span>&copy; <span id="year"></span> Sreeja Ranjan</span>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== 6. LIGHTBOX MODAL (CLICK FOR DETAILS & NAVIGATION) ========== -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+
+    <div class="lightbox-panel">
+      <button
+        type="button"
+        class="lightbox-close"
+        data-close-lightbox
+        aria-label="Close artwork view"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-media">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+
+      <div class="lightbox-info">
+        <p class="eyebrow" id="lightbox-meta"></p>
+        <h2 id="lightbox-title"></h2>
+        <p class="lightbox-description" id="lightbox-description"></p>
+
+        <div class="lightbox-nav">
+          <button type="button" id="prev-btn" class="nav-btn" aria-label="Previous artwork">
+            &larr; Prev
+          </button>
+          <span class="lightbox-index" id="lightbox-index">1 / 14</span>
+          <button type="button" id="next-btn" class="nav-btn" aria-label="Next artwork">
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
