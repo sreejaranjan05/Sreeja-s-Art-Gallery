@@ -10,7 +10,7 @@ const artworks = [
     title: "Kalamkari Krishna",
     category: "traditional",
     medium: "Kalamkari Illustration",
-    image: "images/KalamkariPainting.jpeg",
+    image: "images/KalamkariPainting.jpeg?v=2",
     description:
       "A traditional Kalamkari-inspired piece depicting Lord Krishna playing the flute beneath blooming branches, surrounded by ornate cows, swirling florals, and a bold terracotta backdrop framed by a geometric border."
   },
@@ -18,7 +18,7 @@ const artworks = [
     title: "Madhubani Radha & Krishna",
     category: "traditional",
     medium: "Madhubani Folk Painting",
-    image: "images/MadhubaniPainting.jpeg",
+    image: "images/MadhubaniPainting.jpeg?v=2",
     description:
       "A vibrant Madhubani scene of Radha and Krishna by a lotus pond beneath an arching tree, watched over by a peacock and glowing moon, enclosed in an intricate red-and-gold motif border."
   },
@@ -42,7 +42,7 @@ const artworks = [
     title: "Ghibli Garden Cottage",
     category: "scenery",
     medium: "Landscape Painting",
-    image: "images/GibliPainting.jpeg",
+    image: "images/GibliPainting.jpeg?v=2",
     description:
       "A cozy Studio Ghibli-inspired hideaway tucked among sunlit trees, complete with a quiet stone lantern, mossy garden rocks, wildflowers, and rich dappled foliage."
   },
@@ -50,7 +50,7 @@ const artworks = [
     title: "Starry Night in Space",
     category: "scenery",
     medium: "Acrylic / Mixed Media",
-    image: "images/StarryNightSpaceRecreaction.jpeg",
+    image: "images/StarryNightSpaceRecreaction.jpeg?v=2",
     description:
       "A cosmic twist on Van Gogh's Starry Night, painted in rhythmic swirling strokes as a bright rocket lifts off from a cratered moon past Earth, glowing planets, and a radiant golden sun."
   },
@@ -74,7 +74,7 @@ const artworks = [
     title: "Yumeko Jabami",
     category: "portraits",
     medium: "Watercolor Illustration",
-    image: "images/YumekoWatercolorPainting.jpeg",
+    image: "images/YumekoWatercolorPainting.jpeg?v=2",
     description:
       "An expressive watercolor character portrait featuring Yumeko's striking crimson blazer, dark hair, and intense red eyes as she reaches forward toward the viewer."
   },
